@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark header-bg">
+        <div class="container-fluid">
+            <div class="d-flex">
+                <button class="custom-menu navbar-toggler border-0" type="button">
+                    <i class="fas fa-bars"></i>
+                    <span class="ms-2">Menu</span>
+                </button>
+                
+                <div class="d-flex align-items-center">
+                    <img src="./icons/Auto Save.png" alt="Sync" class="me-3"  onclick="location.reload()">
+                    <a href="mailto:himashu123@gmail.com"><img src="./icons/email.png" alt="Mail" class="me-3" ></a>
+                </div>
+            </div>
+            
+            <div class="navbar-nav ">
+                <span class="navbar-text text-white me-3">Lorem Ipsum</span>
+            </div>
+            <div class="d-flex align-items-center">
+                 <div class="dropdown mb-2">
+                                        <button class="btn  btn-sm" data-bs-toggle="dropdown">
+                                                  <span class="text-white me-2">David Warner</span>
+                                        </button>
+                                
+
+
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">My Profile</a></li>
+                                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                                        <li><a class="dropdown-item" href="#">Logout</a></li>
+                                    </ul>
+      
+              <div class="position-relative d-inline-block mt-2">
+  <img src="./icons/Notification.png" alt="Sync"   onclick="location.reload()">
+  <!-- Notification badge -->
+  <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    5
+    <span class="visually-hidden">unread messages</span>
+  </span>
+</div>
+            </div>
+        </div>
+    </nav>
+      <!-- <div class="col-md-2 col-lg-2 bg-main sidebar"></div> -->
+
+    <div class="container-fluid p-0 ">
+        <div class="main-dashboard ">
+        <div class="menu_bar row g-0">
+            <!-- Secondary Menu -->
+            <div class="col-12">
+                <nav class="navbar navbar-expand-lg second-item-menu" >
+                    <div class="container-fluid p-0">
+                        <div class="navbar-nav">
+                            <a class="nav-link active" href="#">Menu 1</a>
+                            <a class="nav-link text-muted" href="#">Menu 2</a>
+                            <a class="nav-link text-muted" href="#">Menu 3</a>
+                            <a class="nav-link text-muted" href="#">Menu 4</a>
+                            <a class="nav-link text-muted" href="#">Menu 5</a>
+                            <a class="nav-link text-muted" href="#">Menu 6</a>
+                            <a class="nav-link text-muted" href="#">Menu 7</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+         <div class="breadcrumb_bar row g-0">
+            <!-- Secondary Menu -->
+            <div class="col-12">
+                <nav class="navbar navbar-expand-lg second-nav">
+                    <div class="container-fluid p-0">
+                         <nav aria-label="breadcrumb" >
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#"><i class="fas fa-home text-primary"></i></a></li>
+                        <li class="breadcrumb-item"><a href="#" class="text-primary">Path 1</a></li>
+                        <li class="breadcrumb-item"><a href="#" class="text-primary">Path 2</a></li>
+                        <li class="breadcrumb-item active">Path 3</li>
+                    </ol>
+                </nav>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <div class="body_wrapper row g-0">
+            <!-- Sidebar -->
+            <div class="col-md-4 sidebar">
+                <!-- Breadcrumb -->
+               
+
+                <!-- Profile Section -->
+                <div class="profile-section">
+                    <div class="d-flex align-items-start mb-3">
+                        <img src="./icons/Avatar.png" alt="Liam Walker" class="me-2">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start mt-3">
+                                <div class="d-flex align-items-center">
+                                    <h6 class="mb-0 me-2 ">Liam Walker</h6>
+                                    <small class="text-muted age">31 Years</small>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button id="startBtn" class="btn btn-timer btn-sm me-2">
+                                         Start Timer
+                                    </button>
+                                    <span id="timer">00:00</span>
+                                    
+                                    <div class="dropdown mb-2">
+                                        <button class="btn btn-dots btn-sm" data-bs-toggle="dropdown">
+                                        <i class="fas fa-ellipsis-v"></i>
+                                        </button>
+                                
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Add</a></li>
+                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                        <li><a class="dropdown-item" href="#">Delete</a></li>
+                                    </ul>
+                            </div>
+                                </div>
+                                
+                            </div>
+                            <p class="mt-3"><strong>Lorem Ipsum:</strong> Lorem Ipsum</p>
+                        </div>
+                    </div>
+                <hr class="my-3">
+                    
+                    
+                    <div class="mb-3">
+                        <div class="mb-2"><strong>Lorem Ipsum:</strong> Dolor Sit Amet</div>
+                        <div class="mb-2"><strong>Lorem Ipsum:</strong> Dolor Sit Amet</div>
+                        <div class="mb-3"><strong>Lorem Ipsum:</strong> Dolor Sit Amet</div>
+                    </div>
+                <hr class="my-3">
+
+
+                    <div class="contact-buttons mb-3">
+                        <button class="btn btn-dots btn-sm">
+                             <img src="./icons/Chat.png" alt="Sync" class="me-1 img-icon" >
+                            Chat
+                        </button>
+                         <button class="btn btn-dots btn-sm">
+                             <img src="./icons/email (2).png" alt="Sync" class="me-1 img-icon" >
+                            eMail
+                        </button>
+                         <button class="btn btn-dots btn-sm">
+                             <img src="./icons/WhatsApp.png" alt="Sync" class="me-1 img-icon" >
+                            WhatsApp
+                        </button>
+                        <button class="btn btn-dots btn-sm">
+                             <img src="./icons/Vector 364.png" alt="Sync" class="me-1 img-icon" >
+                            call
+                        </button>
+                    </div>
+                <hr class="my-3">
+
+
+                     <div class="d-flex align-items-center mb-3">
+                      <img src="./icons/Case.png" alt="Sync" class="me-3 img-icon" >
+                        <h6 class="mb-0 text-primary">Lorem Ipsum</h6>
+                    </div>
+                <hr class="my-3">
+
+                    
+                    <div class="row mb-3">
+                        <div class="col-6">
+                        <div class="mb-1"><b>Lorem Ipsum</b></div>
+                        <small class="text-muted">LW-SC190-0020</small>
+                        </div>
+                    <div class="col-6 text-end">
+                         <button class="btn btn-sm mb-3 btn-submitted">Submitted</button>
+                         </div>
+                    </div>
+                    
+                    
+                    <div class="mb-3">
+                        <div class="mb-1"><b>Lorem Ipsum</b></div>
+                        <small class="text-muted">Skill Shortage (Skill Assessment)</small>
+                    </div>
+                    
+
+                    <div class="row  mb-3">
+                        <div class="col-3">
+                            <div class="fw-bold">Source</div>
+                            <p class="text-muted profile">Dolor Sit Amet</p>
+                        </div>
+                        <div class="col-3">
+                            <div class="fw-bold">Opened</div>
+                            <p class="text-muted profile">Dolor Sit Amet</p>
+                        </div>
+                        <div class="col-3">
+                            <div class="fw-bold">Submitted</div>
+                            <p class="text-muted profile">Dolor Sit Amet</p>
+                        </div>
+                        <div class="col-3">
+                            <div class="fw-bold">Approved</div>
+                            <small class="text-muted">-</small>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-2"><strong>Lorem Ipsum</strong></div>
+                    <div class="d-flex flex-wrap">
+                        <span class="badge badge-custom  me-2 mb-1">Ethan Roberts</span>
+                        <span class="badge badge-custom  me-2 mb-1">Emily Thompson</span>
+                        <span class="badge badge-custom  me-2 mb-1">Lucas Bennett</span>
+                    </div>
+                </div>
+
+                <!-- Lorem Ipsum Section -->
+                <!-- <div class="section-card">
+                   
+                </div> -->
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-md-8 main-content" style="background-color: #F4F6FA;">
+                <!-- Dropdown Controls -->
+                <div class="row mb-4">
+                    <div class="col-12">
+                        <div class="d-flex overflow-auto dropdown-mobile">
+                            <div class="dropdown">
+                                <button class="btn dropdown-custom dropdown-toggle first" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn dropdown-custom dropdown-toggle second" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn dropdown-custom dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn btn-outline-secondary dropdown-toggle second second-dropdown" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn btn-outline-secondary dropdown-toggle second  second-dropdown" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown mb-2">
+                                <button class="btn btn-outline-secondary dropdown-toggle second second-dropdown four" type="button" data-bs-toggle="dropdown">
+                                    Lorem Ipsum
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Process</a></li>
+                                    <li><a class="dropdown-item" href="#">Completed</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabs -->
+                <ul class="nav nav-tabs tab-ul" id="mainTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab1-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button">Tab 1</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab2-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button">Tab 2</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab3-tab" data-bs-toggle="tab" data-bs-target="#tab3" type="button">Tab 3</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab4-tab" data-bs-toggle="tab" data-bs-target="#tab4" type="button">Tab 4</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab5-tab" data-bs-toggle="tab" data-bs-target="#tab5" type="button">Tab 5</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab6-tab" data-bs-toggle="tab" data-bs-target="#tab6" type="button">Tab 6</button>
+                    </li>
+                </ul>
+
+                <!-- Tab Content -->
+                <div class="tab-content" id="mainTabsContent">
+                    <div class="tab-pane fade show active" id="tab1" role="tabpanel">
+                        <div class="table-container">
+                            <h5 class="text-primary mb-4">Lorem Ipsum</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">  
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon" >
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab2" role="tabpanel">
+                        <div class="table-container">
+                            <h5 class="text-primary mb-4">Tab 2 Content</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon" >
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab3" role="tabpanel">
+                        <div class="table-container">
+                            <h5 class="text-primary mb-4">Tab 3 Content</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon" >
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab4" role="tabpanel">
+                       <div class="table-container">
+                            <h5 class="text-primary mb-4">Tab 4 Content</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon" >
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab5" role="tabpanel">
+                      <div class="table-container">
+                            <h5 class="text-primary mb-4">Tab 5 Content</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon">
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab6" role="tabpanel">
+                        <div class="table-container">
+                            <h5 class="text-primary mb-4">Tab 6 Content</h5>
+                             <hr class="my-3">
+                             <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="scrollbar-custom">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Simply dummy text</h6>
+                                            <p class="text-muted mb-1"> - </p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Dummy text</h6>
+                                            <p class="text-muted mb-1">-</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://flagcdn.com/w20/gb.png" alt="UK Flag" class="me-2 img-icon" >
+                                                <span class="text-muted">Simply dummy text</span>
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                              <h5 class=" mb-4">Lorem Ipsum</h5>
+                            <div class="">
+                                <div class="row g-3">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                       
+                                      
+                                    </div>
+                                    
+                                    <!-- Column 2 -->
+                                    <div class="col-md-4">
+                                        
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        
+                                       
+                                       
+                                    </div>
+                                    
+                                    <!-- Column 3 -->
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                        <div class="mb-3">
+                                            <h6>Lorem Ipsum</h6>
+                                            <p class="text-muted mb-1">Simply dummy text</p>
+                                        </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <script>
+    let timerInterval;
+    let seconds = 0;
+
+    document.getElementById("startBtn").addEventListener("click", function () {
+      // Reset if clicked again
+      clearInterval(timerInterval);
+      seconds = 0;
+
+      // Show timer when start button is clicked
+      document.getElementById("timer").style.display = "inline";
+
+      timerInterval = setInterval(() => {
+        seconds++;
+        let min = String(Math.floor(seconds / 60)).padStart(2, "0");
+        let sec = String(seconds % 60).padStart(2, "0");
+        document.getElementById("timer").textContent = `${min}:${sec}`;
+      }, 1000);
+    });
+  </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
