@@ -243,5 +243,12 @@ background-color: #e9ecef;
 .second-item-menu{
     display: none;
 }
+.profile-name{
+    justify-content: space-between;
+}
+.profile-timer{
+    justify-content: space-between;
+    margin-top: 10px;
+}
   
 }
